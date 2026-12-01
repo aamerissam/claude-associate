@@ -2,7 +2,7 @@
 
 | Domain | L01 | L02 | L03 |
 |---|---|---|---|
-| D01 - AI and Model Foundations | Not started | Not started | Not started |
+| D01 - AI and Model Foundations | In progress | Not started | Not started |
 | D02 - Claude Platform and Capabilities | Not started | Not started | Not started |
 | D03 - Prompting and Task Execution | Not started | Not started | Not started |
 | D04 - Evaluation and Validation | Not started | Not started | Not started |
@@ -16,4 +16,4 @@
 | Date | Concept | Score | Misconceptions | Retest |
 |---|---|---|---|---|
 
-Next: review first official course and establish D01-L01-S01-C01. No lessons or assessments completed.
+Current: D01-L01-S01-C01 — lesson presented; assessment pending. No mastery or quiz result recorded. Next: validate C01 before starting C02.
