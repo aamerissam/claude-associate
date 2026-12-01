@@ -16,4 +16,4 @@
 | Date | Concept | Score | Misconceptions | Retest |
 |---|---|---|---|---|
 
-Current: D01-L01-S01-C01 — lesson presented; assessment pending. No mastery or quiz result recorded. Next: validate C01 before starting C02.
+Current: D01-L01-S01-C01 — independent lesson presented. Official orientation and C01 source lesson review pending; assessment pending. Official lesson navigation mapped on 2026-12-01. No mastery, video completion or quiz result recorded. Next: review Intro and What We Mean by AI, reconcile the concept note with the source, then validate C01 before C02.
