@@ -13,6 +13,6 @@
 | E5 — Configuration and Knowledge Management | 15% |
 | E6 — Responsible Use, Data Protection, and Governance | 17% |
 
-See [coverage matrix](Coverage-Matrix.md) for the 21 skill mappings. The exam uses six domains; our eight D01–D08 folders are a learning structure. Troubleshooting remains useful across other exam objectives. The full guide text was accessible through indexed public PDF; visual PDF rendering failed. Partner lesson bodies and the two additional course outlines remain unavailable. No passing guarantee or complete lesson-level equivalence is claimed.
+See [coverage matrix](Coverage-Matrix.md) for the 21 skill mappings. The exam uses six domains; our eight D01–D08 folders are a learning structure. Troubleshooting remains useful across other exam objectives. The full guide text was accessible through indexed public PDF; visual PDF rendering failed. Partner lesson bodies remain unavailable. The two additional module outlines and introductions were supplied on 2026-12-02; see the coverage matrix for their alignment. No passing guarantee or complete lesson-level equivalence is claimed.
 
 The guide encourages AI Fluency (Delegation, Description, Discernment, Diligence), official feature documentation, practical use of Projects/instructions/knowledge/Skills, a connected workplace source, memory controls and original scenario practice.

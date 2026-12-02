@@ -1,6 +1,6 @@
 # Official learning path
 
-Based on learner-provided course list, 2026-12-01. [Associate path](https://anthropic-partners.skilljar.com/path/claude-associate).
+Based on learner-provided course list, 2026-12-01, supplemented by Module 5 and Module 7 outlines and introductions supplied 2026-12-02. [Associate path](https://anthropic-partners.skilljar.com/path/claude-associate).
 
 | # | Course | Minutes (approx.) | Status |
 |---|---|---:|---|
@@ -14,10 +14,10 @@ Based on learner-provided course list, 2026-12-01. [Associate path](https://anth
 | 8 | [Workflow Integration and Solution Design](https://anthropic-partners.skilljar.com/path/claude-associate/workflow-integration-solution-design) | 63 | Not started |
 | 9 | [Governance, Risk and Responsible Use](https://anthropic-partners.skilljar.com/path/claude-associate/governance-risk-responsible-use) | 55 | Not started |
 | 10 | [Claude for your function](https://academy.claude.com/use-cases) | 30 | Not started |
-| 11 | [Configuration and Knowledge Management](https://anthropic-partners.skilljar.com/path/claude-certified-associate-foundations/configuration-knowledge-management) | 47 | Not started |
-| 12 | [Troubleshooting and Optimization](https://anthropic-partners.skilljar.com/path/claude-certified-associate-foundations/troubleshooting-optimization) | 30 | Not started |
+| 11 | [Configuration & Knowledge Management (Module 5)](https://anthropic-partners.skilljar.com/path/claude-certified-associate-foundations/configuration-knowledge-management) | 47 | Not started |
+| 12 | [Troubleshooting & Optimization (Module 7)](https://anthropic-partners.skilljar.com/path/claude-certified-associate-foundations/troubleshooting-optimization) | 30 | Not started |
 
 Courses 11–12 are additional certification prep. Total listed duration: 601 minutes excluding independent practice.
 
 
-[Detailed course-to-vault mapping and exam coverage](Coverage-Matrix.md). Course 11 and 12 detailed outlines pending. Source-dependent specifics to be verified at concept level.
+[Detailed course-to-vault mapping and exam coverage](Coverage-Matrix.md). All 12 course scopes are now mapped. Module 5 and Module 7 lesson titles and screen counts are recorded in the coverage matrix. Course list positions are not module numbers. Official lesson content, quiz questions and exact feature behavior remain subject to source verification. No course completion is inferred.

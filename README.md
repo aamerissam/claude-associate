@@ -18,4 +18,4 @@ The repository is public at initialization. Use independently authored notes, sy
 
 ## Curriculum baseline
 
-Eight complete domain roadmaps and 24 populated learning layer files; 88 matched conceptual, operational and discrimination study blocks. See [coverage audit](Resources/Coverage-Matrix.md) and [original assessments](Quizzes/Domain-Assessments.md). This is an independent authored preparation baseline, not an official curriculum reproduction or certification completion. The private lesson bodies and two detailed prep outlines remain unavailable.
+Eight complete domain roadmaps and 24 populated learning layer files; 88 matched conceptual, operational and discrimination study blocks. See [coverage audit](Resources/Coverage-Matrix.md) and [original assessments](Quizzes/Domain-Assessments.md). This is an independent authored preparation baseline, not an official curriculum reproduction or certification completion. All 12 course scopes are now mapped; private lesson bodies and official assessment content remain unverified.

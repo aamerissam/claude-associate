@@ -8,6 +8,11 @@
 
 Recall the corresponding L01 branch without notes. Follow the matching S/C sequence, check authorization and feature availability, execute the synthetic activity, verify the result and clean up test objects. If unavailable, do a paper exercise and mark theory-only. These are original activities, not copies of official private exercises.
 
+
+**Module 7 alignment (learner-supplied outline, 2026-12-02):** S01–S02 correspond to Diagnosing Underperforming Prompts & Outputs; S03-C01 to Adjusting Approach from Feedback; S03-C02 to Optimizing Workflows. See the [domain overview](index.md) for official quiz/completion checkpoints and cross-domain links. Exact lesson bodies are not verified.
+
+**Feedback-driven operating sequence (independent):** 1. Save the original prompt, relevant inputs, configuration and failed criterion. 2. Translate reviewer feedback into a testable defect (for example, a missing source citation rather than 'bad answer'). 3. Classify the likely cause: prompt/task, context/evidence, model/effort or configuration/access. 4. Change one relevant variable; keep a baseline for comparison. 5. Repeat the test on normal and edge cases. 6. Record verified outcome, residual risk and next action; escalate or revert if requirements remain unmet. This sequence is an independent practice method consistent with the supplied module introduction, not a transcription of the private lesson.
+
 ## S01 — Diagnose
 
 ### C01 — Prompt and specification gaps
@@ -92,7 +97,7 @@ ID: D08-L02-S03-C01 · E5.4 E1.3 E3.2 · Practice pending.
 
 **Prerequisites:** corresponding L01 concept, authorized access or theory-only simulation; isolated synthetic test context.
 
-**Exercise:** Build three synthetic regression cases: correct input, missing evidence and conflicting evidence. Establish required fields and verification rules. Compare baseline and revised prompts/configuration; repeat where behavior varies.
+**Exercise:** Build three synthetic regression cases: correct input, missing evidence and conflicting evidence. Establish required fields and verification rules. Collect reviewer feedback such as 'the missing approval date was invented'; express it as the measurable requirement 'return unknown when an approval date is not supplied'. Compare baseline and a targeted revision with the same inputs; repeat where behavior varies. Record whether the original defect and unrelated required behaviors pass.
 
 **Expected result and verification:** Check each case against acceptance criteria; record failures, changes and repeatability. Reject improvements that break another required behavior.
 

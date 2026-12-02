@@ -37,6 +37,13 @@ mindmap
 
 Academic: organize conceptual knowledge before application. Simply: know the features and why they exist. Reconstruct the map from memory after study.
 
+
+**Module 5 alignment (learner-supplied outline, 2026-12-02):** S01 corresponds to Configuring Projects; S02 to Connectors & Uploaded Knowledge; S03 to System-Level Instructions That Stick; S04 to Maintaining Configurations. The section/lesson crosswalk and official quiz/completion checkpoints are in the [domain overview](index.md). Exact lesson bodies are not verified.
+
+**Academic explanation:** A configured baseline is a reusable initial state combining scoped instructions, authoritative knowledge and procedural guidance. Separating durable context from task-specific inputs reduces repeated setup and makes configuration changes testable. Configuration improves consistency but cannot guarantee accuracy; source freshness, authorization and regression checks remain necessary.
+
+**Simply:** Prepare the workspace once, supply only the new task facts each time, and keep its rules and references up to date.
+
 ## S01 — Project configuration
 
 ### C01 — Scoped instructions and project boundaries

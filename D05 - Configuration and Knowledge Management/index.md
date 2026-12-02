@@ -8,7 +8,19 @@ Configure a repeatable Claude workspace with appropriately scoped instructions, 
 
 ## Course alignment
 
-Configuration and Knowledge Management (additional certification prep; detailed outline unavailable); Claude 101; Cowork standing context. [Detailed course coverage](../Resources/Coverage-Matrix.md). Local sections are instructional groupings, not the official examination domain identifiers.
+Configuration & Knowledge Management (Associate Certification · Module 5; outline and introduction supplied 2026-12-02); Claude 101; Cowork standing context. [Detailed course coverage](../Resources/Coverage-Matrix.md). Local sections are instructional groupings, not the official examination domain identifiers.
+
+| Official Module 5 lesson | Our section |
+|---|---|
+| Module Introduction | Global vision: configured baseline versus one-off prompting |
+| Configuring Projects | S01 — Project configuration |
+| Connectors & Uploaded Knowledge | S02 — Knowledge sources |
+| System-Level Instructions That Stick | S03 — Instruction design |
+| Maintaining Configurations | S04 — Configuration lifecycle; D08 configuration faults |
+| Module 5 Quiz | Official checkpoint pending; independent D05 assessment available |
+| Module Complete | Official completion checkpoint pending |
+
+The supplied introduction frames operation as preparing context, instructions and procedures before each conversation and maintaining them over time. The course's precise techniques and quiz contents have not been inspected.
 
 ## Roadmap
 

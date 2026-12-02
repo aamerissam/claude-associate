@@ -8,6 +8,11 @@
 
 Recall the corresponding L01 section without notes. Follow the matching S/C sequence. Confirm approved feature access, perform the synthetic exercise, verify its result against acceptance criteria and clean up test objects. If no access, mark theory-only and work through the procedure on paper. None of the following exercises is claimed to have been completed or to reproduce a private course exercise.
 
+
+**Module 5 alignment (learner-supplied outline, 2026-12-02):** S01 corresponds to Configuring Projects; S02 to Connectors & Uploaded Knowledge; S03 to System-Level Instructions That Stick; S04 to Maintaining Configurations. The section/lesson crosswalk and official quiz/completion checkpoints are in the [domain overview](index.md). Exact lesson bodies are not verified.
+
+**Integrated configured-baseline practice (independent):** Use the fictional control-review Project in S01-C01/C02 as a running workspace. First document its goal, source version, stable output contract, permitted actions and review requirement. Run two separate conversations with different synthetic inputs, confirm the same standing procedure and source version but different task facts, then update the source and retest both cases using the S04 exercises. Record the before/after configuration and approval/rollback decision. If a feature is unavailable, use a paper configuration and label it theory-only. This practice connects the existing concepts rather than introducing another concept or claiming official exercise equivalence.
+
 ## S01 — Project configuration
 
 ### C01 — Scoped instructions and project boundaries

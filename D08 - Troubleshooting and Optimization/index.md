@@ -8,7 +8,17 @@ Diagnose degraded Claude results or workflows systematically, isolate prompt/con
 
 ## Course alignment
 
-Troubleshooting and Optimization (additional prep; outline unavailable); cross-cutting support for revised guide E1, E3 and E5. [Detailed course coverage](../Resources/Coverage-Matrix.md). Local sections are instructional groupings, not official exam-domain identifiers.
+Troubleshooting & Optimization (Associate Certification · Module 7; outline and introduction supplied 2026-12-02); cross-cutting support for revised guide E1, E3 and E5. [Detailed course coverage](../Resources/Coverage-Matrix.md). Local sections are instructional groupings, not the official exam-domain identifiers.
+
+| Official Module 7 lesson | Our section |
+|---|---|
+| Diagnosing Underperforming Prompts & Outputs | S01 — Diagnose; S02 — Configuration faults |
+| Adjusting Approach from Feedback | S03-C01 — Controlled comparisons and acceptance tests; D03-S03 |
+| Optimizing Workflows | S03-C02 — Improve repeatable workflows and verify restored quality; D06-S04 |
+| Module 7 Quiz | Official checkpoint pending; independent D08 assessment available |
+| Module Complete | Official completion checkpoint pending |
+
+The supplied introduction advocates a repeatable diagnosis sequence rather than abandoning the task or making random changes. The exact private lesson procedure and quiz contents remain unverified.
 
 ## Roadmap
 

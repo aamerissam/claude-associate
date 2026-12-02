@@ -8,6 +8,11 @@
 
 Identify the objective, evidence, risk and constraints; compare alternatives; choose and justify the smallest appropriate intervention; verify the result. Worked cases teach reasoning; closed-book assessment and retest provide evidence of mastery.
 
+
+**Module 7 alignment (learner-supplied outline, 2026-12-02):** S01–S02 correspond to Diagnosing Underperforming Prompts & Outputs; S03-C01 to Adjusting Approach from Feedback; S03-C02 to Optimizing Workflows. See the [domain overview](index.md) for official quiz/completion checkpoints and cross-domain links. Exact lesson bodies are not verified.
+
+**Feedback interpretation (independent):** A preference complaint may require audience or format adaptation; a factual correction requires evidence and verification; a repeated fault across tasks may indicate persistent configuration or access. Select the correction based on the defect category rather than treating every complaint as a model-capability problem. Keep the original acceptance criteria and verify the new response.
+
 ## S01 — Diagnose
 
 ### C01 — Prompt and specification gaps

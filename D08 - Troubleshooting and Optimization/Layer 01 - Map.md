@@ -35,6 +35,13 @@ mindmap
 
 Academic: organize concepts around mechanisms, relationships and limits. Simply: know what exists and why it matters. Reconstruct the map from memory after study.
 
+
+**Module 7 alignment (learner-supplied outline, 2026-12-02):** S01–S02 correspond to Diagnosing Underperforming Prompts & Outputs; S03-C01 to Adjusting Approach from Feedback; S03-C02 to Optimizing Workflows. See the [domain overview](index.md) for official quiz/completion checkpoints and cross-domain links. Exact lesson bodies are not verified.
+
+**Academic explanation:** Feedback-driven diagnosis is a closed-loop process: compare the observed output with a defined success criterion; formulate a root-cause hypothesis; choose an intervention targeting that cause; measure the new result and check for regressions. The exact official diagnostic sequence has not been inspected; this is the vault's independent model.
+
+**Simply:** Identify what failed and why, change one relevant thing, then check whether it worked without breaking something else.
+
 ## S01 — Diagnose
 
 ### C01 — Prompt and specification gaps

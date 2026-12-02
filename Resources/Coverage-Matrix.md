@@ -30,9 +30,9 @@ The E identifiers are local tracking IDs. Official skill names are retained; top
 | E6.2 | Data Protection in Practice | D02, D07 | Classify, redact/anonymize before disclosure, safe analysis, memory/incognito. | Authored; validation pending |
 | E6.3 | Policy, Ethics, and Diligence | D04, D07 | Bias, transparency, accountability, policy gaps versus training gaps, remediation. | Authored; validation pending |
 
-## Course coverage (12/12 course titles mapped)
+## Course coverage (12/12 course scopes mapped)
 
-All supplied instructional headings mapped below; introductions, quizzes, takeaways and completion steps are tracked separately from study concepts. Full content and hidden screens not inspected. For courses 11–12 only titles and guide-aligned topics are known. No content-level coverage percentage can be asserted.
+All supplied instructional headings mapped below; introductions, quizzes, takeaways and completion steps are tracked separately from study concepts. Full content and hidden screens not inspected. All 12 course scopes now have learner-supplied instructional outlines or tutorial/use-case descriptions, including the two additional certification modules supplied on 2026-12-02. No content-level coverage percentage can be asserted.
 
 ### 01 — AI Capabilities and Limitations
 
@@ -118,19 +118,35 @@ Vault: D06, D07
 - Select and try a role-relevant example: research, drafting, analysis, briefing, comparison, forecasting, incident postmortem, IT help, meeting notes or browser tasks
 - Build one real but sanitized workflow with checks and colleague walkthrough; other examples optional
 
-### 11 — Configuration and Knowledge Management
+### 11 — Configuration & Knowledge Management (Associate Certification · Module 5)
 
-Vault: D05, D08
+Vault: D05, D08. Outline and introduction supplied by the learner from the partner portal on 2026-12-02. The module distinguishes one-off prompting from operating a maintained, configured environment with context, instructions and procedures already in place.
 
-- Additional certification prep named in path; full lesson outline not supplied.
-- Guide-based minimum: Projects, instructions, Skills, knowledge, connectors, memory, configuration maintenance.
+| Official navigation | Screen count | LBLA alignment (same S/C identifiers across the three layers) |
+|---|---:|---|
+| Module Introduction | 1 | D05 domain overview; configured baseline versus one-off prompting |
+| Configuring Projects | 1 | D05-S01-C01–C03: project boundaries, knowledge, Skills, scoped memory |
+| Connectors & Uploaded Knowledge | 1 | D05-S02-C01–C03: source choice, curation and permissions |
+| System-Level Instructions That Stick | 1 | D05-S03-C01–C02: persistent versus task-level instructions and reusable procedures |
+| Maintaining Configurations | 1 | D05-S04-C01–C02; D08-S02: freshness, configuration drift and regression checks |
+| Module 5 Quiz | 2 | Official quiz pending; independent D05 assessments available |
+| Module Complete | 1 | Official completion checkpoint pending |
 
-### 12 — Troubleshooting and Optimization
+[Open D05 roadmap](../D05%20-%20Configuration%20and%20Knowledge%20Management/index.md). Mapping is based on the supplied headings and introduction; the instructional screens have not been inspected. The detailed concept breakdown, exercises and cases are independent study material, not a reproduction of the module.
 
-Vault: D08, D03, D05
+### 12 — Troubleshooting & Optimization (Associate Certification · Module 7)
 
-- Additional certification prep named in path; full lesson outline not supplied.
-- Guide-based minimum: prompt diagnosis, model/effort, context recovery, configuration degradation, workflow improvement.
+Vault: D08, D03, D05, D06. Outline and introduction supplied by the learner from the partner portal on 2026-12-02. The module emphasizes diagnosing the cause of disappointing outputs through a sequence rather than abandoning a task or changing variables randomly.
+
+| Official navigation | Screen count | LBLA alignment (same S/C identifiers across the three layers) |
+|---|---:|---|
+| Diagnosing Underperforming Prompts & Outputs | 1 | D08-S01-C01–C03, S02-C01–C03; D03-S03: isolate prompt, context, model and configuration causes |
+| Adjusting Approach from Feedback | 1 | D08-S03-C01; D03-S03-C01–C03: classify feedback, test a targeted correction and retest |
+| Optimizing Workflows | 1 | D08-S03-C02; D06-S04: evaluate end-to-end quality, review effort, repeatability and cost |
+| Module 7 Quiz | 2 | Official quiz pending; independent D08 assessments available |
+| Module Complete | 1 | Official completion checkpoint pending |
+
+[Open D08 roadmap](../D08%20-%20Troubleshooting%20and%20Optimization/index.md). The diagnostic sequence in the vault is independently developed from the module's stated framing and existing source references; its exact correspondence to the private lesson steps is not verified.
 
 ## Validation gate
 
@@ -138,7 +154,7 @@ For each E skill: source-grounded notes, practical test where applicable, scenar
 
 ## Open evidence gaps
 
-- Obtain the detailed lesson outlines for Configuration and Knowledge Management and Troubleshooting and Optimization, and any relevant slides/transcripts or official documentation needed to verify content depth.
+- Obtain relevant permitted lesson summaries, slides/transcripts or official public documentation where needed to verify instructional depth. All 12 course scopes are now mapped; exact private screen content, including the detailed diagnostic sequence and instruction-design framework, remains unverified.
 - Use official current Claude documentation when creating each concept; do not guess plan-specific UI features or private lesson text.
 - Check official course quizzes and completion requirements in Skilljar if training-path completion is required; the exam guide does not require a course.
 
@@ -156,6 +172,6 @@ For each E skill: source-grounded notes, practical test where applicable, scenar
 | [D08 - Troubleshooting and Optimization](../D08%20-%20Troubleshooting%20and%20Optimization/index.md) | 8 | 8 | 8 |
 | Total | 88 | 88 | 88 |
 
-All concepts share their domain/section/concept identifiers across layers; E tags identify the relevant objectives (see the companion traceability index). All hands-on practice and assessments remain pending unless actual evidence is recorded. The course table above is an outline-level mapping; public references support independent authored content, not a claim that each partner SCORM screen was inspected. The two additional prep course outlines remain an evidence gap. Use the [original domain assessments](../Quizzes/Domain-Assessments.md) and actual Claude practice to validate.
+All concepts share their domain/section/concept identifiers across layers; E tags identify the relevant objectives (see the companion traceability index). All hands-on practice and assessments remain pending unless actual evidence is recorded. The course table above is an outline-level mapping; public references support independent authored content, not a claim that each partner SCORM screen was inspected. Both additional preparation module outlines are now mapped to existing concept identifiers; their lesson bodies remain unverified. Use the [original domain assessments](../Quizzes/Domain-Assessments.md) and actual Claude practice to validate.
 
 [Objective-to-concept traceability](Objective-Traceability.md).

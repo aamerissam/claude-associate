@@ -8,6 +8,11 @@
 
 Identify the need, constraints and stakes; compare plausible approaches; select the smallest appropriate intervention; verify it. Worked examples teach reasoning; answer closed-book questions only after studying, and record mistakes and retests.
 
+
+**Module 5 alignment (learner-supplied outline, 2026-12-02):** S01 corresponds to Configuring Projects; S02 to Connectors & Uploaded Knowledge; S03 to System-Level Instructions That Stick; S04 to Maintaining Configurations. The section/lesson crosswalk and official quiz/completion checkpoints are in the [domain overview](index.md). Exact lesson bodies are not verified.
+
+**Decision lens (independent):** First determine whether the defect is confined to one task or recurs across separate conversations with the same configured baseline. For a one-off missing fact, repair the task input. For a recurring incorrect format, inspect persistent instructions. For recurring wrong facts, inspect source authority and freshness. For recurring procedural errors, inspect the Skill version and its permissions. Retest representative inputs before declaring the baseline repaired.
+
 ## S01 — Project configuration
 
 ### C01 — Scoped instructions and project boundaries
