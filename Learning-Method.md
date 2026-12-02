@@ -27,3 +27,7 @@ Use one domain folder and exactly three primary Markdown layer files inside it: 
 Academic rationale: separate the logical knowledge hierarchy from the filesystem to reduce navigation overhead and context switching. Simply put: a deep knowledge structure does not require deep folders.
 
 Canonical methodology: [Layer-Based Learning Approach](https://github.com/aamerissam/layer-based-learning).
+
+## Canonical LBLA v1.1.0 and authoring standard
+
+Use the [canonical Skill](https://github.com/aamerissam/layer-based-learning/blob/main/SKILL.md). Do not mistake an outline for a complete learning layer. Every domain index must provide a global vision, roadmap, relationships, source references and exit criteria. Every concept must have a conceptual explanation, matching practical exercise with verification, and a worked discrimination scenario or explicit nonapplicability reason. Distinguish CORE guide objectives, supporting explanations and version-sensitive reference details; source grounding and coverage audits are separate from learner mastery. Preserve the active position and existing validated notes. Record theory-only practice, gaps, corrections and retests. Use the public Academy and Help Center where partner lesson bodies are inaccessible, label independent material, and preserve the official outline and outstanding evidence gaps.

@@ -15,3 +15,7 @@ Clone with `git clone https://github.com/aamerissam/claude-associate.git`, then 
 ## Information protection
 
 The repository is public at initialization. Use independently authored notes, synthetic examples and public sources. Do not commit company data, credentials, personal information, restricted course material or real exam questions. Verify current Claude capabilities against official documentation.
+
+## Curriculum baseline
+
+Eight complete domain roadmaps and 24 populated learning layer files; 88 matched conceptual, operational and discrimination study blocks. See [coverage audit](Resources/Coverage-Matrix.md) and [original assessments](Quizzes/Domain-Assessments.md). This is an independent authored preparation baseline, not an official curriculum reproduction or certification completion. The private lesson bodies and two detailed prep outlines remain unavailable.

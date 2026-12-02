@@ -14,3 +14,7 @@
 - [D08 - Troubleshooting and Optimization](D08%20-%20Troubleshooting%20and%20Optimization/index.md)
 
 [Labs](Labs/index.md) · [Quizzes](Quizzes/index.md) · [Mock exams](Mock%20Exams/index.md) · [Templates](Templates/index.md)
+
+## Curriculum readiness
+
+All eight domain indexes and 24 layer files contain authored study material. 88 concept groups map to matching practical and discrimination blocks; 40 fresh questions are available. [Objective traceability](Resources/Objective-Traceability.md) · [Domain assessments](Quizzes/Domain-Assessments.md). Current position remains D01-L01-S01-C01. Authored is not studied or validated; see [Progress](Progress.md) and [evidence gaps](Resources/Coverage-Matrix.md#open-evidence-gaps).

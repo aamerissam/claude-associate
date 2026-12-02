@@ -22,3 +22,7 @@ Current: D01-L01-S01-C01 — independent lesson presented. Official orientation 
 ## Exam coverage checkpoint (2026-12-02)
 
 [21/21 revised exam skills mapped](Resources/Coverage-Matrix.md); 0/21 validated. 12/12 course titles mapped; 10 course outlines/tutorial scopes supplied, 2 additional course outlines outstanding. No course completion or practice score inferred. Record objective IDs E1.1–E6.3 as evidence accumulates. Next learning step remains D01-L01-S01-C01; verify the course source and quiz. Study target is exam guide effective 2026-12-07.
+
+## Curriculum development checkpoint — 2026-12-02
+
+Eight domains, 24 substantive layer files, 88 authored concept groups with corresponding 88 independent practical activities and 88 worked discrimination scenarios. All eight domain indexes have roadmaps and source links. 40 original domain assessment questions are ready in [Domain assessments](Quizzes/Domain-Assessments.md). This is authored coverage, not evidence of learning. The active position and statuses above remain unchanged. C01 source lesson review and quiz pending; no lab or score inferred. Partner videos/SCORM and detailed additional course outlines remain outstanding; resolve source discrepancies during learning.

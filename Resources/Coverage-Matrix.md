@@ -2,33 +2,33 @@
 
 As of 2026-12-02. Source A: learner-supplied navigation and tutorial description for the 10 Associate courses. Source B: [Anthropic exam guide, effective 2026-12-07](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf), section 5. See [Exam blueprint](Exam-Blueprint.md).
 
-## Exam skills (21/21 mapped; none yet validated)
+## Exam skills (21/21 mapped to authored study material; none yet validated)
 
-The E identifiers are local tracking IDs. Official skill names are retained; topics are our concise planning paraphrases and exercises. Mapping is not a claim of mastered content. Every row starts as planned; update to studied, practiced and validated only with evidence.
+The E identifiers are local tracking IDs. Official skill names are retained; topics are our concise planning paraphrases and exercises. Mapping is not a claim of mastered content. Every row now has an authored study representation in the three layers. `Authored` is an editorial status, not a learner status. Update to studied, practiced and validated only with evidence. The 21 listed guide objectives are CORE; additional instructional concepts support those objectives, and changing implementation details remain REFERENCE.
 
 | ID | Skill | Vault domains | Planned scope | Status |
 |---|---|---|---|---|
-| E1.1 | Prompt Construction | D03 | Business objective, role, context, task, constraints, format, audience, source material. | Planned |
-| E1.2 | Task Decomposition and Sequencing | D03, D06 | Staging, task-specific strategies, follow-ups, project workflows, intermediate validation. | Planned |
-| E1.3 | Prompt Diagnosis and Iteration | D03, D08 | Diagnose missing information or unclear requirements; revise, restart, change strategy. | Planned |
-| E2.1 | Output Evaluation and Fitness for Purpose | D04 | Evaluate against requirements and sources; accept, revise or correct. | Planned |
-| E2.2 | Hallucination Detection and Verification | D01, D04 | Check invented claims, citations, contradictions and bias; independent corroboration. | Planned |
-| E2.3 | Review Depth and Escalation | D04, D07 | Risk-based verification, accountability, external delivery, escalation. | Planned |
-| E2.4 | Output Adaptation and Format Selection | D02, D04 | Audience/channel; inline, artifact, structured output, code-based computation, Skill-produced document. | Planned |
-| E3.1 | Capability Selection | D02, D05, D06 | Chat, Projects, Artifacts, Research, code-executed analysis, Skills, connectors, memory. | Planned |
-| E3.2 | Model and Effort Selection | D02, D08 | Model and effort trade-offs, task complexity, cost per completed task, latency and quality. | Planned |
-| E3.3 | Context and Memory Management | D01, D02, D05, D08 | Summarize, restart, Project persistence, memory review/edit/delete, incognito. | Planned |
-| E4.1 | End-to-End Deliverable Workflows | D06 | Requirements, cited research, code-based analysis, synthesis, actionable plan. | Planned |
-| E4.2 | Delegation and Workflow Redesign | D06, D07 | Stakes, reversibility, empathy, accountability; AI-executed, human-reviewed or human-retained. | Planned |
-| E4.3 | Repeatable Workflow Design | D05, D06 | Reusable Projects, Skills, connectors and computation; run consistency and handoff. | Planned |
-| E4.4 | Capability Communication | D06 | Explain value, realistic limitations and oversight to colleagues. | Planned |
-| E5.1 | Project Configuration | D05 | Separate instructions, source knowledge, Skills and scoped memory; isolate projects. | Planned |
-| E5.2 | Connector and Knowledge Management | D05 | Upload versus connect, curate sources, relevance, freshness and noise. | Planned |
-| E5.3 | Persistent-Instruction Design | D03, D05 | Persistent versus task-level instructions; recurring constraints and consistent results. | Planned |
-| E5.4 | Configuration Lifecycle and Degradation | D05, D08 | Diagnose stale knowledge, instruction problems, Skill version changes and memory contamination. | Planned |
-| E6.1 | Use-Case Appropriateness | D06, D07 | Suitability, delegation boundaries, third-party trust, Usage Policy, safeguards. | Planned |
-| E6.2 | Data Protection in Practice | D02, D07 | Classify, redact/anonymize before disclosure, safe analysis, memory/incognito. | Planned |
-| E6.3 | Policy, Ethics, and Diligence | D04, D07 | Bias, transparency, accountability, policy gaps versus training gaps, remediation. | Planned |
+| E1.1 | Prompt Construction | D03 | Business objective, role, context, task, constraints, format, audience, source material. | Authored; validation pending |
+| E1.2 | Task Decomposition and Sequencing | D03, D06 | Staging, task-specific strategies, follow-ups, project workflows, intermediate validation. | Authored; validation pending |
+| E1.3 | Prompt Diagnosis and Iteration | D03, D08 | Diagnose missing information or unclear requirements; revise, restart, change strategy. | Authored; validation pending |
+| E2.1 | Output Evaluation and Fitness for Purpose | D04 | Evaluate against requirements and sources; accept, revise or correct. | Authored; validation pending |
+| E2.2 | Hallucination Detection and Verification | D01, D04 | Check invented claims, citations, contradictions and bias; independent corroboration. | Authored; validation pending |
+| E2.3 | Review Depth and Escalation | D04, D07 | Risk-based verification, accountability, external delivery, escalation. | Authored; validation pending |
+| E2.4 | Output Adaptation and Format Selection | D02, D04 | Audience/channel; inline, artifact, structured output, code-based computation, Skill-produced document. | Authored; validation pending |
+| E3.1 | Capability Selection | D02, D05, D06 | Chat, Projects, Artifacts, Research, code-executed analysis, Skills, connectors, memory. | Authored; validation pending |
+| E3.2 | Model and Effort Selection | D02, D08 | Model and effort trade-offs, task complexity, cost per completed task, latency and quality. | Authored; validation pending |
+| E3.3 | Context and Memory Management | D01, D02, D05, D08 | Summarize, restart, Project persistence, memory review/edit/delete, incognito. | Authored; validation pending |
+| E4.1 | End-to-End Deliverable Workflows | D06 | Requirements, cited research, code-based analysis, synthesis, actionable plan. | Authored; validation pending |
+| E4.2 | Delegation and Workflow Redesign | D06, D07 | Stakes, reversibility, empathy, accountability; AI-executed, human-reviewed or human-retained. | Authored; validation pending |
+| E4.3 | Repeatable Workflow Design | D05, D06 | Reusable Projects, Skills, connectors and computation; run consistency and handoff. | Authored; validation pending |
+| E4.4 | Capability Communication | D06 | Explain value, realistic limitations and oversight to colleagues. | Authored; validation pending |
+| E5.1 | Project Configuration | D05 | Separate instructions, source knowledge, Skills and scoped memory; isolate projects. | Authored; validation pending |
+| E5.2 | Connector and Knowledge Management | D05 | Upload versus connect, curate sources, relevance, freshness and noise. | Authored; validation pending |
+| E5.3 | Persistent-Instruction Design | D03, D05 | Persistent versus task-level instructions; recurring constraints and consistent results. | Authored; validation pending |
+| E5.4 | Configuration Lifecycle and Degradation | D05, D08 | Diagnose stale knowledge, instruction problems, Skill version changes and memory contamination. | Authored; validation pending |
+| E6.1 | Use-Case Appropriateness | D06, D07 | Suitability, delegation boundaries, third-party trust, Usage Policy, safeguards. | Authored; validation pending |
+| E6.2 | Data Protection in Practice | D02, D07 | Classify, redact/anonymize before disclosure, safe analysis, memory/incognito. | Authored; validation pending |
+| E6.3 | Policy, Ethics, and Diligence | D04, D07 | Bias, transparency, accountability, policy gaps versus training gaps, remediation. | Authored; validation pending |
 
 ## Course coverage (12/12 course titles mapped)
 
@@ -141,3 +141,21 @@ For each E skill: source-grounded notes, practical test where applicable, scenar
 - Obtain the detailed lesson outlines for Configuration and Knowledge Management and Troubleshooting and Optimization, and any relevant slides/transcripts or official documentation needed to verify content depth.
 - Use official current Claude documentation when creating each concept; do not guess plan-specific UI features or private lesson text.
 - Check official course quizzes and completion requirements in Skilljar if training-path completion is required; the exam guide does not require a course.
+
+## Authored curriculum baseline — 2026-12-02
+
+| Domain | Concepts in L01 | Matching L02 activities | Matching L03 worked scenarios |
+|---|---:|---:|---:|
+| [D01 - AI and Model Foundations](../D01%20-%20AI%20and%20Model%20Foundations/index.md) | 8 | 8 | 8 |
+| [D02 - Claude Platform and Capabilities](../D02%20-%20Claude%20Platform%20and%20Capabilities/index.md) | 15 | 15 | 15 |
+| [D03 - Prompting and Task Execution](../D03%20-%20Prompting%20and%20Task%20Execution/index.md) | 11 | 11 | 11 |
+| [D04 - Evaluation and Validation](../D04%20-%20Evaluation%20and%20Validation/index.md) | 9 | 9 | 9 |
+| [D05 - Configuration and Knowledge Management](../D05%20-%20Configuration%20and%20Knowledge%20Management/index.md) | 10 | 10 | 10 |
+| [D06 - Cowork and Workflow Integration](../D06%20-%20Cowork%20and%20Workflow%20Integration/index.md) | 15 | 15 | 15 |
+| [D07 - Governance and Responsible Use](../D07%20-%20Governance%20and%20Responsible%20Use/index.md) | 12 | 12 | 12 |
+| [D08 - Troubleshooting and Optimization](../D08%20-%20Troubleshooting%20and%20Optimization/index.md) | 8 | 8 | 8 |
+| Total | 88 | 88 | 88 |
+
+All concepts share their domain/section/concept identifiers across layers; E tags identify the relevant objectives (see the companion traceability index). All hands-on practice and assessments remain pending unless actual evidence is recorded. The course table above is an outline-level mapping; public references support independent authored content, not a claim that each partner SCORM screen was inspected. The two additional prep course outlines remain an evidence gap. Use the [original domain assessments](../Quizzes/Domain-Assessments.md) and actual Claude practice to validate.
+
+[Objective-to-concept traceability](Objective-Traceability.md).

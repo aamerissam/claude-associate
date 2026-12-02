@@ -51,6 +51,14 @@ These properties interact rather than acting as independent modules.
 
 A synthetic incident report must be summarized. Learned knowledge supports understanding security terms; the report and relevant evidence form working context; the requested audience, format and constraints steer the answer; token prediction produces text. A fluent but unsupported conclusion illustrates why validation remains necessary. A missing fact can reflect incomplete context, limited learned knowledge or a failure to use the supplied context. Diagnose before selecting an intervention.
 
+## Roadmap
+
+| Section | Concepts | Exam links (local E IDs) |
+|---|---|---|
+| S01 — Foundations | C01 What We Mean by AI; C02 How AI Gets Its Character | E2.2 |
+| S02 — Core properties | C01 Next Token Prediction; C02 Knowledge; C03 Working Memory; C04 Steerability | E2.2, E3.3, E1.1, E1.3 |
+| S03 — Reliability | C01 When Properties Collide; C02 Next Steps | E1.3, E2.2, E3.3, E2.3, E6.1 |
+
 ## Learning layers and exit criteria
 
 - [L01 — Map](Layer%2001%20-%20Map.md): explain all four properties, the training/inference distinction and their relationships in one's own words.
@@ -64,3 +72,6 @@ The functional diagram uses blue for inputs, teal for mechanisms and purple for 
 Do not dive into transformer mathematics, gradient derivations, API implementation or model deployment unless necessary for a specific concept. D01 primarily supports hallucination detection and verification, capability/context selection and troubleshooting; later domains teach configuration and execution in detail.
 
 Current status: in progress; C01 lesson presented, assessment pending. No mastery or course completion inferred.
+
+
+Public companion overview inspected 2026-12-02: https://academy.claude.com/courses/ai-capabilities-and-limitations. Other authored concepts and exercises are prepared for study; current C01 validation remains pending.
