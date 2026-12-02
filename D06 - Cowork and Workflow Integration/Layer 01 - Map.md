@@ -42,6 +42,49 @@ Planned topic groups from the existing curriculum audit; final concept IDs and d
 
 ## Study navigation
 
-Sections and concepts will be added after review of official course material. No lessons completed.
+Sections and concepts remain planned until source-grounded study. No lessons completed. Each section and its concepts will be developed as headings within this file, not as separate files or directories.
 
-[Domain scope and layers](../index.md) · [Exam coverage matrix](../../Resources/Coverage-Matrix.md)
+## S01 — Cowork
+
+Planned topic groups:
+
+- Setup and task loop
+- Scheduled work and context
+- Skills and plugins
+- Chrome and Microsoft 365
+
+## S02 — Requirements and design
+
+Planned topic groups:
+
+- Use-case analysis
+- Research and planning
+- Process and code-based analysis
+- Synthesis
+
+## S03 — Delegation
+
+Planned topic groups:
+
+- Stakes and reversibility
+- Judgment and empathy
+- AI execution versus human review
+- Accountability
+
+## S04 — Repeatable workflows
+
+Planned topic groups:
+
+- Projects Skills connectors
+- Iteration and checkpoints
+- Reusable deliverables
+
+## S05 — Safe handoff
+
+Planned topic groups:
+
+- Skill validation
+- Sharing and team handoff
+- Value and limitations
+
+[Domain scope and layers](index.md) · [Exam coverage matrix](../Resources/Coverage-Matrix.md)

@@ -8,6 +8,6 @@ Platform, capability and context — planned scope, not completed lessons. See [
 - S04: context limits, summarize/restart, persistence, memory and incognito; when each applies
 - L02: compare models with identical inputs; use each core capability; review/edit/delete memory where available. L03: choose a feature and model/effort under constraints.
 
-- [L01 — Map](L01%20-%20Map/index.md)
-- [L02 — Operate](L02%20-%20Operate/index.md)
-- [L03 — Discriminate](L03%20-%20Discriminate/index.md)
+- [L01 — Map](Layer%2001%20-%20Map.md)
+- [L02 — Operate](Layer%2002%20-%20Operate.md)
+- [L03 — Discriminate](Layer%2003%20-%20Discriminate.md)

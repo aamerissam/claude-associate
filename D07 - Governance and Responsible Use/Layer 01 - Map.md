@@ -41,6 +41,48 @@ Planned topic groups from the existing curriculum audit; final concept IDs and d
 
 ## Study navigation
 
-Sections and concepts will be added after review of official course material. No lessons completed.
+Sections and concepts remain planned until source-grounded study. No lessons completed. Each section and its concepts will be developed as headings within this file, not as separate files or directories.
 
-[Domain scope and layers](../index.md) · [Exam coverage matrix](../../Resources/Coverage-Matrix.md)
+## S01 — Appropriate use
+
+Planned topic groups:
+
+- Suitability and safeguards
+- Anthropic Usage Policy
+- Delegation limits
+
+## S02 — Feature trust
+
+Planned topic groups:
+
+- Third-party Skills and connectors
+- Permissions and risk
+
+## S03 — Data protection
+
+Planned topic groups:
+
+- Sensitivity and minimization
+- Redaction and anonymization
+- Sensitive data analysis
+- Memory and incognito limits
+
+## S04 — Policy and ethics
+
+Planned topic groups:
+
+- Organizational policies
+- Bias and transparency
+- Policy versus training gaps
+- Corrective action
+
+## S05 — AI Fluency
+
+Planned topic groups:
+
+- Delegation
+- Description
+- Discernment
+- Diligence
+
+[Domain scope and layers](index.md) · [Exam coverage matrix](../Resources/Coverage-Matrix.md)

@@ -7,6 +7,6 @@ Prompting — planned scope, not completed lessons. See [coverage audit](../Reso
 - S03: revise missing/ambiguous specs; restart versus iterate; reusable instructions versus one-off prompts
 - L02: prompt repair; L03: diagnose failure and choose the next step.
 
-- [L01 — Map](L01%20-%20Map/index.md)
-- [L02 — Operate](L02%20-%20Operate/index.md)
-- [L03 — Discriminate](L03%20-%20Discriminate/index.md)
+- [L01 — Map](Layer%2001%20-%20Map.md)
+- [L02 — Operate](Layer%2002%20-%20Operate.md)
+- [L03 — Discriminate](Layer%2003%20-%20Discriminate.md)

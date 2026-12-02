@@ -36,6 +36,39 @@ Planned topic groups from the existing curriculum audit; final concept IDs and d
 
 ## Study navigation
 
-Sections and concepts will be added after review of official course material. No lessons completed.
+Sections and concepts remain planned until source-grounded study. No lessons completed. Each section and its concepts will be developed as headings within this file, not as separate files or directories.
 
-[Domain scope and layers](../index.md) · [Exam coverage matrix](../../Resources/Coverage-Matrix.md)
+## S01 — Discernment
+
+Planned topic groups:
+
+- Accuracy and completeness
+- Relevance
+- Fitness for purpose
+
+## S02 — Failure patterns
+
+Planned topic groups:
+
+- Hallucination and false citations
+- Inconsistency and bias
+- Fact checking and grounding
+
+## S03 — Diligence
+
+Planned topic groups:
+
+- Review depth
+- Human correction and escalation
+- Internal versus external use
+
+## S04 — Adaptation
+
+Planned topic groups:
+
+- Audience and channel
+- Inline and artifact outputs
+- Structured and code-based outputs
+- Skill-produced deliverables
+
+[Domain scope and layers](index.md) · [Exam coverage matrix](../Resources/Coverage-Matrix.md)

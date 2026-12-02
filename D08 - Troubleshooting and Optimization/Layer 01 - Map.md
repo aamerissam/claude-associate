@@ -33,6 +33,32 @@ Planned topic groups from the existing curriculum audit; final concept IDs and d
 
 ## Study navigation
 
-Sections and concepts will be added after review of official course material. No lessons completed.
+Sections and concepts remain planned until source-grounded study. No lessons completed. Each section and its concepts will be developed as headings within this file, not as separate files or directories.
 
-[Domain scope and layers](../index.md) · [Exam coverage matrix](../../Resources/Coverage-Matrix.md)
+## S01 — Diagnose
+
+Planned topic groups:
+
+- Prompt and specification gaps
+- Context problems
+- Model or effort mismatch
+
+## S02 — Configuration faults
+
+Planned topic groups:
+
+- Knowledge freshness
+- Persistent instructions
+- Skill versions
+- Memory and isolation
+
+## S03 — Optimize and verify
+
+Planned topic groups:
+
+- Isolate variables
+- Compare controlled runs
+- Improve repeatable workflows
+- Verify restored quality
+
+[Domain scope and layers](index.md) · [Exam coverage matrix](../Resources/Coverage-Matrix.md)

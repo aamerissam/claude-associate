@@ -9,6 +9,6 @@ Cowork and workflows — planned scope, not completed lessons. See [coverage aud
 - S05: safe operation, Skill validation, sharing, handoff and capability/value communication
 - L02: redesign one sanitized workflow and demonstrate to a colleague. L03: choose automation boundaries.
 
-- [L01 — Map](L01%20-%20Map/index.md)
-- [L02 — Operate](L02%20-%20Operate/index.md)
-- [L03 — Discriminate](L03%20-%20Discriminate/index.md)
+- [L01 — Map](Layer%2001%20-%20Map.md)
+- [L02 — Operate](Layer%2002%20-%20Operate.md)
+- [L03 — Discriminate](Layer%2003%20-%20Discriminate.md)

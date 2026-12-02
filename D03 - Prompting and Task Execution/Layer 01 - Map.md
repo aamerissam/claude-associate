@@ -33,6 +33,32 @@ Planned topic groups from the existing curriculum audit; final concept IDs and d
 
 ## Study navigation
 
-Sections and concepts will be added after review of official course material. No lessons completed.
+Sections and concepts remain planned until source-grounded study. No lessons completed. Each section and its concepts will be developed as headings within this file, not as separate files or directories.
 
-[Domain scope and layers](../index.md) · [Exam coverage matrix](../../Resources/Coverage-Matrix.md)
+## S01 — Effective prompts
+
+Planned topic groups:
+
+- Role and context
+- Task and audience
+- Output format
+- Constraints and source evidence
+
+## S02 — Decomposition
+
+Planned topic groups:
+
+- Staged work
+- Intermediate validation
+- Research and analysis
+- Drafting and brainstorming
+
+## S03 — Diagnostic iteration
+
+Planned topic groups:
+
+- Missing or ambiguous requirements
+- Revise versus restart
+- Persistent versus task instructions
+
+[Domain scope and layers](index.md) · [Exam coverage matrix](../Resources/Coverage-Matrix.md)

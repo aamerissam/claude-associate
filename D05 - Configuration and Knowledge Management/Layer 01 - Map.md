@@ -36,6 +36,39 @@ Planned topic groups from the existing curriculum audit; final concept IDs and d
 
 ## Study navigation
 
-Sections and concepts will be added after review of official course material. No lessons completed.
+Sections and concepts remain planned until source-grounded study. No lessons completed. Each section and its concepts will be developed as headings within this file, not as separate files or directories.
 
-[Domain scope and layers](../index.md) · [Exam coverage matrix](../../Resources/Coverage-Matrix.md)
+## S01 — Project configuration
+
+Planned topic groups:
+
+- Scoped instructions
+- Knowledge and Skills
+- Scoped memory and isolation
+
+## S02 — Knowledge sources
+
+Planned topic groups:
+
+- Connect versus upload
+- Curate and refresh
+- Permissions and relevance
+
+## S03 — Instruction design
+
+Planned topic groups:
+
+- Global and Project instructions
+- Task-level prompts
+- Skill testing and versions
+
+## S04 — Configuration lifecycle
+
+Planned topic groups:
+
+- Stale or noisy sources
+- Instruction drift
+- Skill version changes
+- Cross-workstream memory
+
+[Domain scope and layers](index.md) · [Exam coverage matrix](../Resources/Coverage-Matrix.md)

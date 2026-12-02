@@ -38,6 +38,41 @@ Planned topic groups from the existing curriculum audit; final concept IDs and d
 
 ## Study navigation
 
-Sections and concepts will be added after review of official course material. No lessons completed.
+Sections and concepts remain planned until source-grounded study. No lessons completed. Each section and its concepts will be developed as headings within this file, not as separate files or directories.
 
-[Domain scope and layers](../index.md) · [Exam coverage matrix](../../Resources/Coverage-Matrix.md)
+## S01 — Entry points
+
+Planned topic groups:
+
+- Chat and first conversations
+- Web desktop mobile
+- Choose the work surface
+
+## S02 — Capability layer
+
+Planned topic groups:
+
+- Projects and Artifacts
+- Skills and connectors
+- Enterprise search and Research
+- File image and code-based analysis
+
+## S03 — Models and effort
+
+Planned topic groups:
+
+- Fable Opus Sonnet Haiku
+- Plan and admin availability
+- Capability versus effort
+- Quality speed and cost per task
+
+## S04 — Context management
+
+Planned topic groups:
+
+- Context limits
+- Summarize or restart
+- Persistence and memory
+- Incognito
+
+[Domain scope and layers](index.md) · [Exam coverage matrix](../Resources/Coverage-Matrix.md)
