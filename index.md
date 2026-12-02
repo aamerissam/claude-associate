@@ -1,8 +1,8 @@
 # Study dashboard
 
-[Method](Learning-Method.md) · [Progress](Progress.md) · [Courses](Resources/Learning-Path.md) · [Exam guide](Resources/Exam-Blueprint.md)
+[Method](Learning-Method.md) · [Progress](Progress.md) · [Courses](Resources/Learning-Path.md) · [Exam guide](Resources/Exam-Blueprint.md) · [Coverage audit](Resources/Coverage-Matrix.md)
 
-## Provisional domains
+## Learning domains (independent structure)
 
 - [D01 - AI and Model Foundations](D01%20-%20AI%20and%20Model%20Foundations/index.md)
 - [D02 - Claude Platform and Capabilities](D02%20-%20Claude%20Platform%20and%20Capabilities/index.md)

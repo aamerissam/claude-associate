@@ -17,3 +17,8 @@
 |---|---|---|---|---|
 
 Current: D01-L01-S01-C01 — independent lesson presented. Official orientation and C01 source lesson review pending; assessment pending. Official lesson navigation mapped on 2026-12-01. No mastery, video completion or quiz result recorded. Next: review Intro and What We Mean by AI, reconcile the concept note with the source, then validate C01 before C02.
+
+
+## Exam coverage checkpoint (2026-12-02)
+
+[21/21 revised exam skills mapped](Resources/Coverage-Matrix.md); 0/21 validated. 12/12 course titles mapped; 10 course outlines/tutorial scopes supplied, 2 additional course outlines outstanding. No course completion or practice score inferred. Record objective IDs E1.1–E6.3 as evidence accumulates. Next learning step remains D01-L01-S01-C01; verify the course source and quiz. Study target is exam guide effective 2026-12-07.

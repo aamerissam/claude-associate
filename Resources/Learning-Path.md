@@ -18,3 +18,6 @@ Based on learner-provided course list, 2026-12-01. [Associate path](https://anth
 | 12 | [Troubleshooting and Optimization](https://anthropic-partners.skilljar.com/path/claude-certified-associate-foundations/troubleshooting-optimization) | 30 | Not started |
 
 Courses 11–12 are additional certification prep. Total listed duration: 601 minutes excluding independent practice.
+
+
+[Detailed course-to-vault mapping and exam coverage](Coverage-Matrix.md). Course 11 and 12 detailed outlines pending. Source-dependent specifics to be verified at concept level.

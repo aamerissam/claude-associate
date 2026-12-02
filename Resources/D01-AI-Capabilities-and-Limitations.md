@@ -17,5 +17,6 @@ Source: partner course navigation supplied by the learner on 2026-12-01. [Course
 | Steerability | [Try it out](https://anthropic-partners.skilljar.com/path/claude-associate/ai-capabilities-and-limitations/456460) | D01-L02 — Steerability |
 | Putting it all together and next steps | [When Properties Collide](https://anthropic-partners.skilljar.com/path/claude-associate/ai-capabilities-and-limitations/456459) | D01-L01-S03-C01 |
 | Putting it all together and next steps | [Next Steps](https://anthropic-partners.skilljar.com/path/claude-associate/ai-capabilities-and-limitations/456461) | D01-L01-S03-C02 |
+| Putting it all together and next steps | [Course Quiz](https://anthropic-partners.skilljar.com/path/claude-associate/ai-capabilities-and-limitations/456462) | D01 assessment (official, pending) |
 
 Use the course sequence, including practical exercises after each property. Store conceptual notes under L01 and exercise records under L02. L03 adds independent scenario-based discrimination. No video completion or assessment result is assumed. Calibrated trust and the 4D framework may be supplementary topics; they are not named standalone lessons in the supplied outline.
