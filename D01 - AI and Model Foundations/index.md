@@ -10,28 +10,7 @@ Sources: [official course map](../Resources/D01-AI-Capabilities-and-Limitations.
 
 ## Mental map
 
-```mermaid
-flowchart TD
-    D["D01 — AI and Model Foundations"]
-    D --> S1["S01 — Foundations"]
-    D --> S2["S02 — Core properties"]
-    S1 --> C11["C01 — What We Mean by AI"]
-    S1 --> C12["C02 — How AI Gets Its Character"]
-    S2 --> C21["C01 — Next Token Prediction"]
-    S2 --> C22["C02 — Knowledge"]
-    S2 --> C23["C03 — Working Memory"]
-    S2 --> C24["C04 — Steerability"]
-    S1 --> S3["S03 — Reliability"]
-    S2 --> S3
-    S3 --> C31["C01 — When Properties Collide"]
-    S3 --> C32["C02 — Next Steps"]
-    classDef section fill:#dbeafe,stroke:#3b82f6,color:#172554
-    classDef concept fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-    classDef synthesis fill:#f3e8ff,stroke:#a855f7,color:#581c87
-    class S1,S2 section
-    class C11,C12,C21,C22,C23,C24 concept
-    class S3,C31,C32 synthesis
-```
+The canonical [domain mind map](L01%20-%20Map/index.md#domain-mind-map) is the first section of L01. See it for the complete hierarchy; the functional model below remains separate because it depicts a process rather than a topic hierarchy.
 
 ## Functional model
 
@@ -78,7 +57,7 @@ A synthetic incident report must be summarized. Learned knowledge supports under
 - [L02 — Operate](L02%20-%20Operate/index.md): perform the four official Try it out activities or clearly labelled independent alternatives. Observe results and record limitations.
 - [L03 — Discriminate](L03%20-%20Discriminate/index.md): diagnose scenarios, distinguish causes, select mitigations and validate outputs. Complete an original domain assessment; review the official course quiz if accessible.
 
-Blue = foundations/input or section; teal = concepts and mechanisms; purple = synthesis/output. The layer labels are separate from this conceptual diagram; no reliance on theme-specific colors.
+The functional diagram uses blue for inputs, teal for mechanisms and purple for outputs. The canonical L01 mind map uses separate explicit hierarchy markers (domain, section, concept).
 
 ## Scope boundary
 
