@@ -20,6 +20,44 @@ Troubleshooting & Optimization (Associate Certification · Module 7; outline and
 
 The supplied introduction advocates a repeatable diagnosis sequence rather than abandoning the task or making random changes. The exact private lesson procedure and quiz contents remain unverified.
 
+## Mental map
+
+The canonical [domain mind map](Layer%2001%20-%20Map.md#domain-mind-map) is the opening section of L01. It shows the hierarchy of topics; the functional model below shows how the capabilities, decisions and controls interact.
+
+## Functional model
+
+```mermaid
+flowchart TD
+    F["Observed defect and reviewer feedback"] --> D["Define failed acceptance criterion"]
+    B["Baseline inputs, settings and expected result"] --> D
+    D --> H["Form root-cause hypothesis"]
+    H --> C["Classify: prompt, context, model or configuration"]
+    C --> I["Apply one targeted correction"]
+    I --> T["Retest against baseline and edge cases"]
+    T --> Q{"Defect fixed without regression?"}
+    Q -->|No| H
+    Q -->|Yes| M["Measure quality, cost and review effort"]
+    M --> O["Verified correction and updated baseline"]
+    classDef input fill:#dbeafe,stroke:#3b82f6,color:#172554
+    classDef mechanism fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+    classDef output fill:#f3e8ff,stroke:#a855f7,color:#581c87
+    class F,B input
+    class D,H,C,I,T,Q,M mechanism
+    class O output
+```
+
+The sequence is independently authored and aligned with the supplied Module 7 introduction; the exact official lesson procedure has not been inspected.
+
+**Academic explanation:** Diagnostic optimization is a feedback-controlled process: operationalize the failure as a testable discrepancy, form a causal hypothesis, intervene on the relevant variable, and compare the outcome to a stable baseline and regression cases. Improvement is defined by accepted end-to-end quality, not a single favorable retry.
+
+**Plain language:** Find the exact failure, work out the likely cause, change one relevant thing, and test whether it fixes the problem without breaking anything else.
+
+The diagram uses blue for inputs, teal for mechanisms and decision gates, and purple for outputs or dispositions, consistent with D01.
+
+## One running example
+
+A fictional weekly report begins citing an obsolete policy. Preserve the failed output, inspect the source version and connector access, restore an authorized current source, and rerun the same report plus a missing-source case. Only close the gap if both meet their criteria.
+
 ## Roadmap
 
 | Section | Concepts | Exam links (local E IDs) |

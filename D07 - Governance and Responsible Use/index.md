@@ -10,6 +10,47 @@ Select appropriate Claude use cases, protect sensitive data, assess feature and 
 
 Governance, Risk & Responsible Use (Module 6); Cowork safety; AI Fluency. [Detailed course coverage](../Resources/Coverage-Matrix.md). Local sections are instructional groupings, not official exam-domain identifiers.
 
+## Mental map
+
+The canonical [domain mind map](Layer%2001%20-%20Map.md#domain-mind-map) is the opening section of L01. It shows the hierarchy of topics; the functional model below shows how the capabilities, decisions and controls interact.
+
+## Functional model
+
+```mermaid
+flowchart TD
+    U["Proposed use case and expected benefit"] --> G["Assess suitability and risk"]
+    P["Applicable policy, terms and legal constraints"] --> G
+    D["Data sensitivity and action scope"] --> G
+    G --> Q{"Permitted and appropriate?"}
+    Q -->|No or uncertain| S["Stop, seek approval or choose alternative"]
+    Q -->|Yes| M["Minimize data and verify feature trust"]
+    M --> L["Least privilege and delegation boundaries"]
+    L --> X["Authorized AI-assisted execution"]
+    X --> V["Evidence, fairness and human review"]
+    V --> A{"Required safeguards satisfied?"}
+    A -->|No| R["Correct or escalate"]
+    R --> G
+    A -->|Yes| O["Accountable approved outcome"]
+    classDef input fill:#dbeafe,stroke:#3b82f6,color:#172554
+    classDef mechanism fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+    classDef output fill:#f3e8ff,stroke:#a855f7,color:#581c87
+    class U,P,D input
+    class G,Q,M,L,X,V,A,R mechanism
+    class S,O output
+```
+
+The model is a governance decision aid, not a legal determination or a substitute for current vendor policy, organizational controls or qualified human judgment.
+
+**Academic explanation:** Responsible AI governance applies preventive authorization and data controls, detective evaluation and corrective escalation to a defined use case. Ethical and policy requirements constrain delegation independently of technical capability. Human accountability includes meaningful review and accurate disclosure where applicable.
+
+**Plain language:** Check whether the task is allowed, share only necessary information, limit what the assistant can do, and have the right person verify the result before it is used.
+
+The diagram uses blue for inputs, teal for mechanisms and decision gates, and purple for outputs or dispositions, consistent with D01.
+
+## One running example
+
+A proposed synthetic staff report requires only aggregated ticket counts. Remove unnecessary identifiers, use an approved environment, restrict access and verify the calculation. If the use case or data handling lacks approval, stop rather than rely on incognito mode.
+
 ## Roadmap
 
 | Section | Concepts | Exam links (local E IDs) |

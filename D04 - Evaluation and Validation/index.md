@@ -10,6 +10,46 @@ Evaluate Claude-assisted outputs against evidence, purpose and consequences; det
 
 Evaluating & Validating Claude’s Output (Module 3); AI Fluency Discernment and Diligence. [Detailed course coverage](../Resources/Coverage-Matrix.md). Local sections are instructional groupings, not the official examination domain identifiers.
 
+## Mental map
+
+The canonical [domain mind map](Layer%2001%20-%20Map.md#domain-mind-map) is the opening section of L01. It shows the hierarchy of topics; the functional model below shows how the capabilities, decisions and controls interact.
+
+## Functional model
+
+```mermaid
+flowchart TD
+    O["Candidate AI output"] --> D["Discernment: compare against criteria"]
+    E["Authoritative evidence and calculations"] --> D
+    R["Purpose, audience and stakes"] --> D
+    D --> F["Identify factual errors, omissions or bias"]
+    F --> V["Independent verification and risk-based review"]
+    V --> Q{"Fit for intended use?"}
+    Q -->|Correctable| C["Revise and recheck"]
+    C --> D
+    Q -->|Unsupported or high-risk| S["Reject or escalate"]
+    Q -->|Yes| A["Adapt format and audience"]
+    A --> H["Check final version and obtain required approval"]
+    H --> B["Accepted deliverable"]
+    classDef input fill:#dbeafe,stroke:#3b82f6,color:#172554
+    classDef mechanism fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+    classDef output fill:#f3e8ff,stroke:#a855f7,color:#581c87
+    class O,E,R input
+    class D,F,V,Q,C,A,H mechanism
+    class S,B output
+```
+
+A conceptual quality-control process, not a guarantee that any particular review catches every error. Mandatory review requirements depend on the actual use case.
+
+**Academic explanation:** Output evaluation is criterion-referenced assurance. Discernment tests accuracy, completeness and fitness against evidence; Diligence adjusts verification depth and approval to risk. Adaptation may alter presentation, so the final version must preserve validated claims and material caveats.
+
+**Plain language:** Check whether the answer is correct, complete and useful. Fix what can be fixed, escalate unsupported conclusions, and check the final version before releasing it.
+
+The diagram uses blue for inputs, teal for mechanisms and decision gates, and purple for outputs or dispositions, consistent with D01.
+
+## One running example
+
+A fictional audit brief accurately reports nine of twelve passed checks but omits a critical failure. Detect the omission using the source checklist, restore the material finding, verify the revised summary and obtain the required human approval.
+
 ## Roadmap
 
 | Section | Concepts | Exam links (local E IDs) |

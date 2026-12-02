@@ -10,6 +10,49 @@ Design a safe, repeatable Claude-assisted professional workflow from requirement
 
 Introduction to Claude Cowork; Workflow Integration & Solution Design (Module 4); Claude for your function. [Detailed course coverage](../Resources/Coverage-Matrix.md). Local sections are instructional groupings, not official exam-domain identifiers.
 
+## Mental map
+
+The canonical [domain mind map](Layer%2001%20-%20Map.md#domain-mind-map) is the opening section of L01. It shows the hierarchy of topics; the functional model below shows how the capabilities, decisions and controls interact.
+
+## Functional model
+
+```mermaid
+flowchart TD
+    N["Business requirements and acceptance criteria"] --> D["Map tasks and delegation boundaries"]
+    A["Authorized sources and tools"] --> P["Configure workspace and plan"]
+    D --> P
+    P --> X["Execute delegated stages"]
+    X --> V["Verify intermediate evidence and results"]
+    V --> Q{"Requirements satisfied?"}
+    Q -->|No| R["Repair relevant stage or escalate"]
+    R --> P
+    Q -->|Yes| H["Human review and release authorization"]
+    H --> O["Approved deliverable and handoff"]
+    O --> L["Measure pilot quality and rework"]
+    L --> S{"Safe repeatable process?"}
+    S -->|Yes| W["Versioned reusable workflow or schedule"]
+    S -->|No| R
+    W --> P
+    classDef input fill:#dbeafe,stroke:#3b82f6,color:#172554
+    classDef mechanism fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+    classDef output fill:#f3e8ff,stroke:#a855f7,color:#581c87
+    class N,A input
+    class D,P,X,V,Q,R,H,L,S mechanism
+    class O,W output
+```
+
+This is a workflow-design model, not the internal Cowork execution loop or a promise that every feature can be scheduled or delegated.
+
+**Academic explanation:** Workflow integration decomposes work into dependent activities with explicit inputs, outputs, authorization boundaries and acceptance gates. Delegation determines execution responsibility; accountable human approval is separate. Pilot evidence and regression checks support controlled repeatability.
+
+**Plain language:** Define the job, decide which steps Claude can do, set up the tools, check the work, get the necessary approval and only then reuse or schedule the proven process.
+
+The diagram uses blue for inputs, teal for mechanisms and decision gates, and purple for outputs or dispositions, consistent with D01.
+
+## One running example
+
+For a fictional recurring incident postmortem, Claude can extract evidence and draft the timeline. A responsible reviewer verifies the impact and root cause. Keep the release decision human-controlled; reuse the workflow only after representative tests pass.
+
 ## Roadmap
 
 | Section | Concepts | Exam links (local E IDs) |

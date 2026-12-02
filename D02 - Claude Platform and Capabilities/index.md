@@ -6,6 +6,46 @@ Choose an appropriate work surface, capability, model, effort and context strate
 
 **Academic rationale:** organize a domain around its underlying capabilities, their application and conditional selection. **Simply:** understand the whole topic, practice it, then make the right decision in a new situation.
 
+## Mental map
+
+The canonical [domain mind map](Layer%2001%20-%20Map.md#domain-mind-map) is the opening section of L01. It shows the hierarchy of topics; the functional model below shows how the capabilities, decisions and controls interact.
+
+## Functional model
+
+```mermaid
+flowchart TD
+    T["Task and required deliverable"] --> S["Select work surface"]
+    P["Plan, admin policy and permissions"] --> S
+    S --> C["Select capabilities"]
+    K["Relevant evidence and context"] --> E["Configure task context"]
+    C --> E
+    E --> M["Select model and effort"]
+    M --> X["Execute with authorized tools"]
+    X --> O["Draft, analysis or artifact"]
+    O --> V{"Meets acceptance criteria?"}
+    V -->|Yes| A["Validated deliverable"]
+    V -->|No| R["Diagnose missing context, capability or reasoning"]
+    R --> S
+    classDef input fill:#dbeafe,stroke:#3b82f6,color:#172554
+    classDef mechanism fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+    classDef output fill:#f3e8ff,stroke:#a855f7,color:#581c87
+    class T,P,K input
+    class S,C,E,M,X,V,R mechanism
+    class O,A output
+```
+
+This is a human capability-selection model, not Claude's internal tool-routing architecture. Availability, context behavior and permissions vary by account.
+
+**Academic explanation:** Capability selection is a constrained decision problem: the required output, available tools, permissions and context determine feasible execution paths; model capability and effort influence execution quality and resource use within that feasible set. Validate the result before concluding that the selected combination is adequate.
+
+**Plain language:** Choose the right workspace and tools first, supply the relevant information, then choose the model and effort. Check the result rather than assuming a stronger model solves every problem.
+
+The diagram uses blue for inputs, teal for mechanisms and decision gates, and purple for outputs or dispositions, consistent with D01.
+
+## One running example
+
+A recurring synthetic audit report needs approved source retrieval, a reusable procedure and an editable deliverable. Use an authorized connector or a verified snapshot, a scoped Project/Skill where appropriate, and an Artifact or document. Select a suitable available model and verify every material finding. The components are complementary, not interchangeable.
+
 ## Roadmap
 
 | Section | Concepts | Exam links (local E IDs) |

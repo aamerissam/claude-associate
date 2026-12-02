@@ -10,6 +10,45 @@ Translate a professional need into a verifiable instruction, decompose complex w
 
 Prompting & Task Execution (Module 2); Claude 101: Getting better results. [Detailed course coverage](../Resources/Coverage-Matrix.md). Local sections are instructional groupings, not the official examination domain identifiers.
 
+## Mental map
+
+The canonical [domain mind map](Layer%2001%20-%20Map.md#domain-mind-map) is the opening section of L01. It shows the hierarchy of topics; the functional model below shows how the capabilities, decisions and controls interact.
+
+## Functional model
+
+```mermaid
+flowchart TD
+    N["Business need and audience"] --> P["Specify task and output"]
+    C["Relevant context and sources"] --> P
+    R["Constraints and success criteria"] --> P
+    P --> D["Decompose and sequence if needed"]
+    D --> G["Execute one task or stage"]
+    G --> O["Candidate output"]
+    O --> V{"Acceptance criteria met?"}
+    V -->|Yes, more stages| G
+    V -->|Yes, complete| A["Verified deliverable"]
+    V -->|No| F["Classify defect and revise"]
+    F --> P
+    classDef input fill:#dbeafe,stroke:#3b82f6,color:#172554
+    classDef mechanism fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+    classDef output fill:#f3e8ff,stroke:#a855f7,color:#581c87
+    class N,C,R input
+    class P,D,G,V,F mechanism
+    class O,A output
+```
+
+The diagram represents an independent prompting workflow; it does not claim to reproduce Anthropic's precise private-course five-component framework.
+
+**Academic explanation:** Prompting converts an intended outcome into observable task requirements and a bounded execution context. Decomposition creates intermediate representations that can be verified before dependent work proceeds. Feedback closes the loop by correcting the specific unmet requirement.
+
+**Plain language:** Tell Claude what you need, provide the evidence and rules, split difficult tasks into checkable steps, and fix the specific problem if an answer fails.
+
+The diagram uses blue for inputs, teal for mechanisms and decision gates, and purple for outputs or dispositions, consistent with D01.
+
+## One running example
+
+For a synthetic incident report, specify the management audience, permitted facts, required sections and treatment of unknowns. Extract and check the timeline before drafting conclusions. If the draft invents an impact figure, correct the evidence rule and recheck the output.
+
 ## Roadmap
 
 | Section | Concepts | Exam links (local E IDs) |

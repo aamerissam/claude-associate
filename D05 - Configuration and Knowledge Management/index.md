@@ -22,6 +22,47 @@ Configuration & Knowledge Management (Associate Certification · Module 5; outli
 
 The supplied introduction frames operation as preparing context, instructions and procedures before each conversation and maintaining them over time. The course's precise techniques and quiz contents have not been inspected.
 
+## Mental map
+
+The canonical [domain mind map](Layer%2001%20-%20Map.md#domain-mind-map) is the opening section of L01. It shows the hierarchy of topics; the functional model below shows how the capabilities, decisions and controls interact.
+
+## Functional model
+
+```mermaid
+flowchart TD
+    I["Scoped persistent instructions"] --> B["Configured Project baseline"]
+    K["Curated uploaded knowledge"] --> B
+    S["Skills and reusable procedures"] --> B
+    C["Approved connectors and permissions"] --> B
+    M["Applicable memory and project scope"] --> B
+    B --> X["Task execution in configured context"]
+    T["Current task and new evidence"] --> X
+    X --> O["Candidate deliverable"]
+    O --> V{"Consistent and source-correct?"}
+    V -->|Yes| A["Verified result"]
+    V -->|No| F["Inspect sources, instructions, Skills or access"]
+    F --> U["Versioned correction and regression test"]
+    U --> B
+    classDef input fill:#dbeafe,stroke:#3b82f6,color:#172554
+    classDef mechanism fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+    classDef output fill:#f3e8ff,stroke:#a855f7,color:#581c87
+    class I,K,S,C,M,T input
+    class B,X,V,F,U mechanism
+    class O,A output
+```
+
+The baseline is a conceptual composition of available capabilities, not a claim that all context is injected in full or that memory, permissions or instruction precedence work identically across every Claude plan.
+
+**Academic explanation:** A configured baseline separates stable procedural constraints and scoped knowledge from the transient state of a task. Controlled configuration maintenance and representative regression tests reduce drift, while authorization and source freshness remain independent constraints on reliability.
+
+**Plain language:** Set up the right workspace, instructions, knowledge and procedures once. For each new conversation, supply the new facts; if results deteriorate, repair and test the relevant part of the configuration.
+
+The diagram uses blue for inputs, teal for mechanisms and decision gates, and purple for outputs or dispositions, consistent with D01.
+
+## One running example
+
+A synthetic control-review Project uses an approved reporting schema, a versioned control policy and an evidence-extraction Skill. Two unrelated test reports should follow the same format without sharing their facts. When the policy changes, refresh the source and rerun both tests.
+
 ## Roadmap
 
 | Section | Concepts | Exam links (local E IDs) |
