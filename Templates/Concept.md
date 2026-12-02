@@ -1,23 +1,27 @@
----
-id: DXX-LXX-SXX-CXX
-status: draft
----
-# Concept title
+# Concept block template
 
-## Objectives
+Copy this block into the appropriate `Layer 01 - Map.md`, `Layer 02 - Operate.md` or `Layer 03 - Discriminate.md` under its `## SXX — Section` heading. Do not create a separate concept file.
 
-## Academic explanation
+```markdown
+### CXX — Concept title
 
-## Plain-language explanation
+ID: DXX-LXX-SXX-CXX · Status: planned
 
-## Mental model
+#### Objectives
 
-## Synthetic example
+#### Academic explanation
 
-## Limitations and failure modes
+#### Plain-language explanation
 
-## Exam distinctions
+#### Mental model and example
 
-## Sources and verification date
+#### Limitations and failure modes
 
-## Quiz reference
+#### Exam distinctions
+
+#### Sources and verification date
+
+#### Validation and quiz reference
+```
+
+[Canonical LBLA layer templates](https://github.com/aamerissam/layer-based-learning/blob/main/assets/Layer-Template.md)
