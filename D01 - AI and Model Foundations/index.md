@@ -10,7 +10,7 @@ Sources: [official course map](../Resources/D01-AI-Capabilities-and-Limitations.
 
 ## Mental map
 
-The canonical [domain mind map](L01%20-%20Map/index.md#domain-mind-map) is the first section of L01. See it for the complete hierarchy; the functional model below remains separate because it depicts a process rather than a topic hierarchy.
+The canonical [domain mind map](Layer%2001%20-%20Map.md#domain-mind-map) is the first section of L01. See it for the complete hierarchy; the functional model below remains separate because it depicts a process rather than a topic hierarchy.
 
 ## Functional model
 
@@ -53,9 +53,9 @@ A synthetic incident report must be summarized. Learned knowledge supports under
 
 ## Learning layers and exit criteria
 
-- [L01 — Map](L01%20-%20Map/index.md): explain all four properties, the training/inference distinction and their relationships in one's own words.
-- [L02 — Operate](L02%20-%20Operate/index.md): perform the four official Try it out activities or clearly labelled independent alternatives. Observe results and record limitations.
-- [L03 — Discriminate](L03%20-%20Discriminate/index.md): diagnose scenarios, distinguish causes, select mitigations and validate outputs. Complete an original domain assessment; review the official course quiz if accessible.
+- [L01 — Map](Layer%2001%20-%20Map.md): explain all four properties, the training/inference distinction and their relationships in one's own words.
+- [L02 — Operate](Layer%2002%20-%20Operate.md): perform the four official Try it out activities or clearly labelled independent alternatives. Observe results and record limitations.
+- [L03 — Discriminate](Layer%2003%20-%20Discriminate.md): diagnose scenarios, distinguish causes, select mitigations and validate outputs. Complete an original domain assessment; review the official course quiz if accessible.
 
 The functional diagram uses blue for inputs, teal for mechanisms and purple for outputs. The canonical L01 mind map uses separate explicit hierarchy markers (domain, section, concept).
 
